@@ -17,7 +17,7 @@ export default function Home() {
     const filteredMovies = movies?.filter((movie) => movie.title.toLowerCase().includes(search.toLowerCase()))
 
     if (!movies)
-        return <p>Loading...</p>
+        return <p className="flex items-center justify-center font-mono text-orange-500">Loading...</p>
     else
         return (
             <>
@@ -43,9 +43,6 @@ export default function Home() {
                                 <div className="px-6 py-4 bg-orange-500 rounded-b-4xl border-l-4 border-r-4 border-b-4 border-t-2 border-sky-500 text-center flex flex-col flex-grow">
                                     <div className="h-16 flex items-center justify-center">
                                         <div className="font-bold text-m mb-2 text-slate-100 font-mono min-h-55 flex items-center justify-center line-clamp-2">{movie.title}</div>
-                                    </div>
-                                    <div>
-                                        <p></p>
                                     </div>
                                     <div className="mt-auto flex justify-center p-1">
                                         <p><Link to={`/Movies/${movie.id}`} className="rounded-full px-4 py-1 bg-slate-100 text-orange-500 hover:text-sky-500 font-mono">View More</Link></p>

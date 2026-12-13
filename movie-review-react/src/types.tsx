@@ -3,11 +3,11 @@ export interface Movie {
     title: string
     synopsys: string
     genre: Genre
-    audiencerating: AudienceRating
-    runtimeinminutes: number
-    releasedate: string
-    imageurl: string
-    criticreviews?: CriticReview[]
+    audienceRating: AudienceRating
+    runtimeInMinutes: number
+    releaseDate: string
+    imageUrl: string
+    criticReviews?: CriticReview[]
 }
 
 export interface Genre {
@@ -22,12 +22,12 @@ export interface AudienceRating {
 
 export interface CriticReview {
     id: number
-    movieid: number
+    movieId: number
     description: string
     rating: number
-    ispublished: boolean
-    createdby: string
-    createddate: string
+    isPublished: boolean
+    createdBy: string
+    createdDate: string
     user: User
 }
 

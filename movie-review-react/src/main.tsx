@@ -9,8 +9,8 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
   <BrowserRouter>
     <Routes>
-      <Route path='/' element={<Home/>} />
-      <Route path='/movies/:id' element={<MovieDetails/>} />
+      <Route path="/" element={<Home/>} />
+      <Route path="/Movies/:id" element={<MovieDetails/>} />
     </Routes>
   </BrowserRouter>
   </StrictMode>,
